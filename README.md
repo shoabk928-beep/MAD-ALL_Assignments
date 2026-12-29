@@ -26,7 +26,7 @@ Welcome to my **Mobile Application Development (MAD)** repository. This reposito
 
 ### 🔹 Assignment 02 – Restaurant Application (Full Stack)
 - **GitHub Repository:** [View Source Code](https://github.com/shoabk928-beep/restaurant-app-mvp-full-stack)
-- **YouTube Demo:** Add Assignment 2 YouTube link here
+- **YouTube Demo (Shorts):** [Watch Assignment 02 Video](https://youtube.com/shorts/vo6QRqLydk0?si=QBtRpZesYsytCFGT)
 - **Android APK / Expo Build:** [Download / Install Android App](https://expo.dev/accounts/shoaib_110/projects/house-of-hunain/builds/d660f25e-3fc8-4605-864f-c79dd4da4646)
 
 ---
